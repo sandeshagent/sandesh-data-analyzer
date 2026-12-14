@@ -1,0 +1,8 @@
+# created by sandesh's agent
+__pycache__/
+*.py[cod]
+.pytest_cache/
+sample_data.csv
+analysis_report.txt
+analysis_summary.txt
+plots/
